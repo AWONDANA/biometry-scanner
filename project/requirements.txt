@@ -1,0 +1,9 @@
+opencv-python-headless
+numpy
+scikit-learn
+scipy
+cryptography
+matplotlib
+fastapi
+uvicorn
+python-multipart
